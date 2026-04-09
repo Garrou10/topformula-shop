@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multivitamin Man - Topformula</title>
+    
+    <!-- Länk till din CSS-fil -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Länk till din JavaScript-fil -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- FLYTANDE HJÄLP-WIDGET -->
+    <div class="floating-help">
+        <div class="help-tab">Behöver du hjälp?</div>
+        <div class="help-avatar">🤖</div>
+    </div>
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="site-header">
+        <div class="header-campaign">
+            Ny lägre moms – vi pressar priserna minst lika mycket!
+        </div>
+        <div class="header-top">
+            <ul class="usp-list">
+                <li><span style="border-radius:50%; border:1px solid white; padding:0 3px;">✓</span> Fraktfritt över 99 kr</li>
+                <li><span style="border-radius:50%; border:1px solid white; padding:0 3px;">✓</span> Svensk fabrik</li>
+                <li><span style="border-radius:50%; border:1px solid white; padding:0 3px;">✓</span> Lägst pris</li>
+            </ul>
+        </div>
+        <div class="header-middle">
+            <div class="header-logo">
+                <a href="website.html" style="display:flex; align-items:center; gap:5px; color:#111; text-decoration:none;">
+                    <span class="logo-icon">♡</span> topformula
+                </a>
+            </div>
+            <div class="header-search">
+                <form action="#">
+                    <input type="search" placeholder="Sök" name="search">
+                    <button type="submit">🔍</button>
+                </form>
+            </div>
+            <div class="header-cart">
+                <div class="user-action" style="position:relative; flex-direction:row; gap:5px; align-items:flex-end;">
+                    <span class="icon" style="font-size:32px;">🛒</span>
+                    <span id="cart-badge" style="position:absolute; top:-5px; right:-10px; background:#f06421; color:white; border-radius:50%; padding:2px 6px; font-size:12px; font-weight:bold; display:none;">0</span>
+                </div>
+            </div>
+        </div>
+        <div class="header-bottom">
+            <nav class="main-navigation">
+                <ul>
+                    <li><a href="website.html" class="active">Kosttillskott ⌄</a></li>
+                    <li><a href="index.html#livsmedel">Livsmedel</a></li>
+                    <li><a href="index.html#traning">Träning ⌄</a></li>
+                    <li><a href="index.html#for-vem">För vem ⌄</a></li>
+                    <li><a href="index.html#fa-hjalp">Få hjälp ⌄</a></li>
+                    <li><a href="index.html#svensktillverkat">Svensktillverkat ⌄</a></li>
+                    <li><a href="index.html#kampanjer">Kampanjer</a></li>
+                    <li><a href="index.html#nyheter">Nyheter</a></li>
+                    <li><a href="index.html#varumarken">Varumärken</a></li>
+                </ul>
+            </nav>
+            <div class="header-user-menu">
+                <div class="user-action">
+                    <span class="icon">♡</span> Favoriter (0)
+                </div>
+                <div class="user-action">
+                    <span class="icon">👤</span> Mitt konto
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HUVUDINNEHÅLL FÖR PRODUKTSIDAN -->
+    <main class="product-page-main">
+        
+        <!-- BREADCRUMBS -->
+        <div class="breadcrumbs">
+            Hem / Kosttillskott / Vitaminer & Mineraler / Topformula / Multivitamin Man | 100 tabletter
+        </div>
+
+        <!-- ÖVRE DELEN: BILDER & KÖPINFORMATION -->
+        <section class="product-hero">
+            
+            <!-- VÄNSTER: BILDGALLERI MED KLICKFUNKTION -->
+            <div class="product-gallery">
+                <div class="product-thumbnails">
+                    <!-- Bilderna för Multivitamin Man -->
+                    <img src="pro5.png" alt="Framsida" class="thumb active-thumb" onclick="changeImage(this)">
+                    <img src="pro5back.png" alt="Innehåll" class="thumb" onclick="changeImage(this)">
+                </div>
+                
+                <div class="product-main-image">
+                    <span class="discount-badge">- 21%</span>
+                    <img id="main-product-image" src="pro5.png" alt="Multivitamin Man">
+                </div>
+            </div>
+
+            <!-- HÖGER: PRODUKTINFO & KÖP -->
+            <div class="product-info-box">
+                <div class="product-brand-row">
+                    <span class="brand-name">Topformula</span>
+                    <span class="icon-heart">♡</span>
+                </div>
+                
+                <h1 class="product-main-title">Topformula | Multivitamin och mineral Man | 100 tabletter</h1>
+                <p class="product-size-label">100 TAB</p>
+
+                <div class="product-rating-row">
+                    <span class="stars-large">★★★★☆ 4.5</span>
+                    <span class="rating-count">(389)</span>
+                    <br>
+                    <a href="#recensioner" class="review-link">Recensioner (82)</a>
+                </div>
+
+                <div class="product-price-large">
+                    <span class="current-price-huge">55 kr</span>
+                    <span class="old-price-strike">70 kr</span>
+                    <div class="rek-pris-label">Rek. pris: 92</div>
+                </div>
+
+                <!-- Köp-knappar -->
+                <div class="add-to-cart-container">
+                    <!-- KVANTITETSVÄLJARE -->
+                    <div class="quantity-selector">
+                        <button type="button" class="qty-btn">−</button>
+                        <input type="text" value="1" class="qty-input">
+                        <button type="button" class="qty-btn">+</button>
+                    </div>
+
+                    <!-- HÄR ÄR FIXEN: Rätt namn och pris är inlagt! -->
+                    <button type="button" class="btn-add-to-cart-large" onclick="addToCart('Multivitamin Man', 55)">
+                        Lägg i varukorgen
+                    </button>
+                </div>
+
+                <div class="stock-delivery-info">
+                    <p><span class="status-dot-green">●</span> <strong>I lager</strong> Normal leveranstid</p>
+                    <p>Senaste lägsta pris: 49 kr <a href="#" class="price-history-link">Se prishistorik</a></p>
+                </div>
+
+                <!-- FRAKT OCH KVALITET -->
+                <div class="product-usps-bottom">
+                    <div class="usps-left">
+                        <div class="usp-item">
+                            <span class="usp-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M5 18h2m4 0h8M3 6h11v12H3zm11 2h4l4 4v6h-8zM16 12h5"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+                            </span>
+                            <span>Fraktfritt över 99 kr</span>
+                        </div>
+                        <div class="usp-item">
+                            <span class="usp-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+                            </span>
+                            <span>Betala tryggt med Walley</span>
+                        </div>
+                    </div>
+                    <!-- Din uppladdade flaggbild -->
+                    <img src="svensk-kvalitet.png" alt="Svensktillverkat Högsta Kvalitet" class="svensk-kvalitet-badge">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- MELLANDELEN: FLIKAR (TABS) -->
+        <section class="product-tabs-section">
+            <ul class="tabs-list">
+                <li class="tab-item active">Detaljer</li>
+                <li class="tab-item">Näringsinnehåll</li>
+                <li class="tab-item">Recensioner</li>
+                <li class="tab-item">Frågor och svar</li>
+            </ul>
+        </section>
+
+        <!-- UNDRE DELEN: PRODUKTBESKRIVNING & DOSERING -->
+        <section class="product-details-content">
+            
+            <h2>Multivitamin Man från Topformula – Näring som matchar mannens vardag</h2>
+            
+            <div class="feature-tags">
+                <span class="tag-pill">Energi</span>
+                <span class="tag-pill">Immunförsvar</span>
+                <span class="tag-pill">Benstomme</span>
+                <span class="tag-pill">Svensktillverkad</span>
+            </div>
+
+            <p class="description-text">
+                En kropp kräver sitt – energi för att orka, styrka för att prestera och balans för att hålla över tid. Multivitamin Man innehåller 23 vitaminer och mineraler i en enda tablett, sammansatta för att möta de viktigaste behoven. Här finns stöd för allt från hormonell balans och motståndskraft till muskler och skelett. Dessutom ger det dig en hjälp på vägen när energin tryter – så att du kan hålla tempot både i vardagen och i det långa loppet.
+            </p>
+
+            <ul class="bullet-list">
+                <li>Hjälper till att bibehålla normala testosteronnivåer i blodet – zink <sup>(1)</sup></li>
+                <li>Stödjer immunsystemets normala funktion – folsyra <sup>(2)</sup>, zink <sup>(3)</sup></li>
+                <li>Spelar en roll i bibehållandet av en stark benstomme – vitamin D <sup>(4)</sup>, mangan <sup>(5)</sup></li>
+                <li>Bidrar till minskad trötthet och utmattning – vitamin B6 <sup>(6)</sup>, magnesium <sup>(7)</sup></li>
+                <li>Bidrar till normal energiomsättning – niacin <sup>(8)</sup>, vitamin B12 <sup>(9)</sup></li>
+            </ul>
+
+            <!-- ACCORDION 1: DOSERING OCH ANVÄNDNING -->
+            <div class="accordion-item" style="margin-top: 30px;">
+                <input type="checkbox" id="dosering-toggle" class="accordion-checkbox">
+                <label for="dosering-toggle" class="accordion-header">
+                    <span class="arrow-closed">▶</span><span class="arrow-open">▼</span> Dosering och användning
+                </label>
+                
+                <div class="accordion-content">
+                    <div class="dosage-image-placeholder">
+                        <img src="pro5info.png" alt="Doseringsbild Multivitamin Man">
+                    </div>
+
+                    <h4 class="dosage-heading">Rekommenderat intag</h4>
+                    <p class="dosage-text">1 tablett per dag, sväljes hel med vätska i samband med måltid. Överskrid ej rekommenderat dagligt intag.</p>
+
+                    <h4 class="dosage-heading">Vilken storlek är det på tabletten?</h4>
+                    <p class="dosage-text">Tabletten är rund med cirka 12 mm i diameter.</p>
+
+                    <h4 class="dosage-heading">När på dagen bör den tas?</h4>
+                    <p class="dosage-text">Kan tas när som helst under dagen, gärna på morgonen eller till lunch.</p>
+
+                    <h4 class="dosage-heading">Ska den tas i samband med måltid?</h4>
+                    <p class="dosage-text">Ja. Produkten innehåller fettlösliga vitaminer som tas upp bättre tillsammans med mat.</p>
+                </div>
+            </div>
+
+            <!-- ACCORDION 2: REFERENSER -->
+            <div class="accordion-item">
+                <input type="checkbox" id="ref-toggle" class="accordion-checkbox">
+                <label for="ref-toggle" class="accordion-header">
+                    <span class="arrow-closed">▶</span><span class="arrow-open">▼</span> Referenser – EFSA (European Food Safety Authority)
+                </label>
+                
+                <div class="accordion-content">
+                    <p><sup>(1)</sup> <a href="#">Zink bidrar till att bibehålla normala testosteronnivåer i blodet</a></p>
+                    <br>
+                    <p><sup>(2)</sup> <a href="#">Folat bidrar till immunsystemets normala funktion</a></p>
+                    <p><sup>(3)</sup> <a href="#">Zink bidrar till immunsystemets normala funktion</a></p>
+                    <br>
+                    <p><sup>(4)</sup> <a href="#">Vitamin D bidrar till att bibehålla normal benstomme</a></p>
+                    <p><sup>(5)</sup> <a href="#">Mangan bidrar till att bibehålla normal benstomme</a></p>
+                    <br>
+                    <p><sup>(6)</sup> <a href="#">Vitamin B6 bidrar till att minska trötthet och utmattning</a></p>
+                    <p><sup>(7)</sup> <a href="#">Magnesium bidrar till att minska trötthet och utmattning</a></p>
+                    <br>
+                    <p><sup>(8)</sup> <a href="#">Niacin bidrar till normal energiomsättning</a></p>
+                    <p><sup>(9)</sup> <a href="#">Vitamin B12 bidrar till normal energiomsättning</a></p>
+                </div>
+            </div>
+
+            <!-- VEGETARISK IKON OCH VARNINGSTEXT -->
+            <div style="display: flex; flex-direction: column; align-items: center; width: max-content; margin-top: 30px; margin-bottom: 20px; color: #32a852; font-weight: bold; font-size: 14px;">
+                <svg viewBox="0 0 24 24" fill="currentColor" style="width: 40px; height: 40px; margin-bottom: 5px;">
+                    <path d="M17,8C8,10 5.9,16.17 3.82,21.34L5.71,22L6.66,19.7C7.14,19.87 7.64,20 8,20C19,20 22,3 22,3C21,5 14,5.25 9,6.25C4,7.25 2,11.5 2,13.5C2,15.5 3.75,17.25 3.75,17.25C7,8 17,8 17,8Z"/>
+                </svg>
+                <span>Vegetarisk</span>
+            </div>
+
+            <p class="warning-text">
+                Kosttillskott bör inte användas som ett alternativ till varierad kost och en hälsosam livsstil. Förvaras i rumstemperatur utom räckhåll för små barn.
+            </p>
+
+        </section>
+
+        <!-- OM TOPFORMULA -->
+        <section class="company-info-container">
+            <div class="info-col">
+                <h2>Topformula – Svensk kvalitet direkt från fabrik</h2>
+                <p>Topformula erbjuder svensktillverkade kosttillskott av högsta kvalitet, direkt från vår fabrik i Gamleby till din dörr. Sedan 2004 har vi levererat hälsokost online till över 350 000 unika kunder över hela Sverige.</p>
+
+                <h3>Kosttillskott och vitaminer online – utan mellanhänder</h3>
+                <p>Hos oss hittar du ett brett sortiment av vitaminer, mineraler och andra kosttillskott med upp till 50% lägre priser. Genom att sälja direkt från fabrik kan vi erbjuda hög kvalitet till konkurrenskraftiga priser, utan att kompromissa.</p>
+            </div>
+            
+            <div class="info-col">
+                <h3>Allt för din hälsa och träning</h3>
+                <p>Oavsett om du vill stärka immunförsvaret, förbättra din prestation eller återhämtning, erbjuder vi kosttillskott och andra typer av hälsoprodukter för att stötta dig i din aktiva livsstil. Vi hjälper dig gärna att hitta rätt produkter för dina behov!</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-logo">
+            <span class="logo-icon">♡</span> topformula
+        </div>
+        <div class="footer-columns">
+            <div class="footer-col">
+                <h3>Kundtjänst</h3>
+                <p>Email: info@topformula.se</p>
+                <p>Telefon: 010 - 88 44 881</p>
+                <p>Mån - Fre, 09.15 - 14.00</p>
+                <p>(lunchstängt 12.00-12.30)</p>
+            </div>
+            <div class="footer-col">
+                <h3>Information</h3>
+                <ul>
+                    <li><a href="#">Kundservice</a></li>
+                    <li><a href="#">Köpvillkor</a></li>
+                    <li><a href="#">Betalning & Leveranser</a></li>
+                    <li><a href="#">Integritetspolicy</a></li>
+                    <li><a href="#">Cookies</a></li>
+                    <li><a href="#">Om topformula</a></li>
+                    <li><a href="#">Tillgänglighetsredogörelse</a></li>
+                    <li><a href="#">Fakta & Guider</a></li>
+                    <li><a href="#">Vanliga produktfrågor</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <ul style="margin-top: 35px;">
+                    <li><a href="#">Svensktillverkat</a></li>
+                    <li><a href="#">Träning</a></li>
+                    <li><a href="#">Kosttillskott</a></li>
+                    <li><a href="#">Hudvård</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <div class="lipscore-badge">
+                    <p style="font-size:24px; color:white; font-weight:bold;">4.7 <span style="font-size:12px; font-weight:normal;">/5</span></p>
+                    <p style="font-size:10px; color:white;">BASERAT PÅ 2344 BETYG</p>
+                    <p style="color:white; font-weight:bold; margin-top:5px;">☆ Lipscore</p>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Nyhetsbrev</h3>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Din e-post" required>
+                    <button type="submit">Registrera</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="logos-row">
+                <span>Klarna.</span> <span>VISA</span> <span style="color:#f06421;">MC</span>
+            </div>
+            <div class="logos-row" style="color:white; font-size:14px;">
+                <span>🕊 EarlyBird</span> <span style="background:red; padding:2px 5px;">instabox</span> <span>DB SCHENKER</span> <span style="color:#00a5e5;">postnord</span> <span style="color:#d40511; background:#ffcc00; padding:2px 5px;">DHL</span>
+            </div>
+            <div class="copyright-text">
+                <p>Built by <strong>UMAIN</strong></p>
+                <p>Powered by <strong>geins</strong></p>
+                <p>Copyright &copy; Topformula</p>
+            </div>
+        </div>
+    </footer>
+<!-- VARUKORG SIDOPANEL -->
+    <div id="cart-overlay" class="cart-overlay" onclick="closeCart()"></div>
+    <div id="cart-panel" class="cart-panel">
+        <div class="cart-header">
+            <h2 id="cart-title" style="font-size: 18px;">Varukorg (0)</h2>
+            <button class="cart-close" onclick="closeCart()">✕</button>
+        </div>
+        
+        <div id="cart-items-list" class="cart-items-list">
+            <!-- Produkterna ritas upp här av JavaScript -->
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-summary-row">
+                <span>Delsumma</span>
+                <span id="cart-subtotal">0 kr</span>
+            </div>
+            <div class="cart-summary-row">
+                <span>Estimerad fraktavgift</span>
+                <span style="font-weight: bold;">Fri frakt</span>
+            </div>
+            <div class="cart-summary-row" style="font-size: 18px; font-weight: bold; margin-top: 10px;">
+                <span>Totalt</span>
+                <span id="cart-total-price">0 kr</span>
+            </div>
+            <button class="btn-checkout">Gå till kassan</button>
+        </div>
+    </div>
+</body>
+</html>

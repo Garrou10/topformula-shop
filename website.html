@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topformula - Kosttillskott</title>
+    
+    <!-- Länk till din separata CSS-fil -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Länk till din framtida JavaScript-fil -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- FLYTANDE HJÄLP-WIDGET -->
+    <div class="floating-help">
+        <div class="help-tab">Behöver du hjälp?</div>
+        <div class="help-avatar">🤖</div>
+    </div>
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="site-header">
+        <!-- Orangea kampanjbandet -->
+        <div class="header-campaign">
+            Ny lägre moms – vi pressar priserna minst lika mycket!
+        </div>
+
+        <!-- TOPPBANDET (USP:ar) -->
+        <div class="header-top">
+            <ul class="usp-list">
+                <li><span style="border-radius:50%; border:1px solid white; padding:0 3px;">✓</span> Fraktfritt över 99 kr</li>
+                <li><span style="border-radius:50%; border:1px solid white; padding:0 3px;">✓</span> Svensk fabrik</li>
+                <li><span style="border-radius:50%; border:1px solid white; padding:0 3px;">✓</span> Lägst pris</li>
+            </ul>
+        </div>
+
+        <!-- MELLANBANDET (Logga, Sök, Varukorg) -->
+        <div class="header-middle">
+            <div class="header-logo">
+                <a href="index.html" style="display:flex; align-items:center; gap:5px; color:#111; text-decoration:none;">
+                    <span class="logo-icon">♡</span> topformula
+                </a>
+            </div>
+            
+            <div class="header-search">
+                <form action="#" onsubmit="event.preventDefault();">
+                    <input type="search" placeholder="Sök" name="search">
+                    <button type="submit">🔍</button>
+                </form>
+            </div>
+            
+            <!-- Endast Varukorgen här uppe nu -->
+<div class="header-cart">
+    <div class="user-action" style="position:relative; flex-direction:row; gap:5px; align-items:flex-end;">
+        <span class="icon" style="font-size:32px;">🛒</span>
+        <span id="cart-badge" style="position:absolute; top:-5px; right:-10px; background:#f06421; color:white; border-radius:50%; padding:2px 6px; font-size:12px; font-weight:bold; display:none;">0</span>
+        
+    </div>
+</div>
+        </div>
+
+        <!-- BOTTENBANDET (Navigering, Favoriter, Mitt konto) -->
+        <div class="header-bottom">
+            <nav class="main-navigation">
+                <ul>
+                    <li><a href="#kosttillskott" class="active">Kosttillskott ⌄</a></li>
+                    <li><a href="#livsmedel">Livsmedel</a></li>
+                    <li><a href="#traning">Träning ⌄</a></li>
+                    <li><a href="#for-vem">För vem ⌄</a></li>
+                    <li><a href="#fa-hjalp">Få hjälp ⌄</a></li>
+                    <li><a href="#svensktillverkat">Svensktillverkat ⌄</a></li>
+                    <li><a href="#kampanjer">Kampanjer</a></li>
+                    <li><a href="#nyheter">Nyheter</a></li>
+                    <li><a href="#varumarken">Varumärken</a></li>
+                </ul>
+            </nav>
+
+            <!-- Favoriter och Mitt konto är flyttade hit -->
+            <div class="header-user-menu">
+                <div class="user-action">
+                    <span class="icon">♡</span>
+                    Favoriter (0)
+                </div>
+                <div class="user-action">
+                    <span class="icon">👤</span>
+                    Mitt konto
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HUVUDINNEHÅLL -->
+    <main>
+        
+        <!-- BREADCRUMBS & INTRO -->
+        <div class="breadcrumbs">
+            Hem / Kosttillskott
+        </div>
+
+        <!-- LÄS MER-SEKTIONEN MED CHECKBOX-HACK -->
+        <section class="category-header">
+            <h2>Kosttillskott</h2>
+            
+            <!-- Den gömda checkboxen styr om texten är öppen eller stängd via CSS -->
+            <input type="checkbox" id="read-more-toggle" class="read-more-checkbox">
+            
+            <div class="read-more-content">
+                <p>
+                    Kroppen behöver alla möjliga näringsämnen för att fungera på ett bra sätt, från proteiner och kolhydrater till fetter, mineraler och vitaminer. Det är fullt möjligt att få i sig allt kroppen behöver genom den vanliga kosten men i vissa fall kan du behöva komplettera. Det är här som kosttillskott kommer in i bilden.
+                </p>
+                
+                <!-- Denna del är dold tills man klickar -->
+                <div class="hidden-text">
+                    <p>Med hjälp av kosttillskott kan du säkerställa att du får i dig tillräckligt av vissa vitaminer, mineraler och andra näringsämnen. Många atleter, tyngdlyftare och personer som gillar att träna hårt använder kosttillskott.</p>
+                    <br>
+                    <p><strong>Vem behöver kosttillskott?</strong><br>Det finns många anledningar till att köpa kosttillskott online. Vitaminbrist är ett bra exempel, speciellt eftersom det kan ha flera besvärliga symptom. Kosttillskott ger dig möjlighet att fylla på dina vitamin- och mineraldepåerna. Detta kan vara extra viktigt för personer med särskild kost eller speciella förutsättningar. Allergier och sjukdomar kan också påverka kroppens vitamin- och mineraldepåer, något som kosttillskott kan kompensera. Kosttillskott är även populärt hos träningsentusiaster som vill få ut mer av sina träningspass.</p>
+                    <br>
+                    <p><strong>Köp kosttillskott online</strong><br>Vi på Topformula har samlat ett stort utbud av kosttillskott från olika varumärken. Du kan enkelt komplettera din kost med hjälp av pulver, kapslar och tabletter som är fyllda med viktiga näringsämnen. Kom ihåg att kosttillskotten inte ska ersätta din kost utan endast komplettera den. Det är alltid viktigt att äta en varierad kost. Det finns många fördelar med att köpa dina kosttillskott genom oss. Först och främst har du ett varierat sortiment av kosttillskott att välja mellan. När du väl har hittat ett eller flera billiga kosttillskott online kan du enkelt beställa dina produkter. Om du beställer innan klockan 14:00 under en vardag kan vi skicka din beställning redan samma dag. Undantag kan dock förekomma på måndagar, då vi hanterar ett större antal ordrar som inkommit under helgen. Dessutom erbjuder vi fraktfritt alternativ om du handlar för över 99 kronor.</p>
+                </div>
+            </div>
+
+            <!-- Den här etiketten fungerar som en knapp kopplad till checkboxen -->
+            <label for="read-more-toggle" class="read-more-label">
+                <span class="show-more">LÄS MER ⌄</span>
+                <span class="show-less">VISA MINDRE ⌃</span>
+            </label>
+        </section>
+
+        <!-- KATEGORI-FILTER (Pills) -->
+        <div class="category-filters">
+            <span>Vitaminer & Mineraler</span> <span class="separator">|</span>
+            <span>Omega-3 & Fettsyror</span> <span class="separator">|</span>
+            <span>Brustabletter</span> <span class="separator">|</span>
+            <span>Tuggtabletter</span> <span class="separator">|</span>
+            <span>Gummies</span> <span class="separator">|</span>
+            <span>Gurkmeja & Ingefära</span> <span class="separator">|</span>
+            <span>Mjölksyrabakterier</span> <span class="separator">|</span>
+            <span>Matsmältning</span> <span class="separator">|</span>
+            <span>Kollagen</span> <span class="separator">|</span>
+            <span>Q10</span> <span class="separator">|</span>
+            <span>Adaptogener</span> <span class="separator">|</span>
+            <span>Svampextrakt</span> <span class="separator">|</span>
+            <span>Växtextrakt</span>
+        </div>
+
+        <!-- PRODUKT-GRID (8 st) -->
+        <section class="products-grid">
+            
+            <!-- Produkt 1 (LÄNKAD TILL PRODUCT.HTML) -->
+            <a href="product.html" class="product-card">
+                <div class="product-image-container">
+                    <span class="discount-badge">- 20%</span>
+                    <img src="pro1.jpg" alt="Omega-3 Forte">
+                    <span class="icon-heart">♡</span>
+                    <div class="icon-add-cart">
+                        <span>🛒</span> Lägg till
+                    </div>
+                </div>
+                <div class="product-meta">
+                    <span class="product-brand">Topformula</span>
+                    <div class="product-pricing">
+                        <span class="current-price">97 kr</span>
+                        <span class="regular-price">Rek. pris: 122 kr</span>
+                    </div>
+                </div>
+                <h3 class="product-title">Topformula | Omega-3 Forte 70% | 90 kapslar</h3>
+                <div class="product-meta">
+                    <span class="product-size">90 KAP</span>
+                </div>
+                <div class="stars">★★★★☆</div>
+            </a>
+
+            <!-- Produkt 2 -->
+            <article class="product-card">
+                
+                <!-- Produkt 2 (Klickbar länk) -->
+            <a href="product2.html" class="product-card">
+                <div class="product-image-container">
+                    <span class="discount-badge">- 50%</span>
+                    <img src="pro2.png" alt="Magnesium">
+                    <span class="icon-heart">♡</span>
+                    <div class="icon-add-cart">
+                        <span>🛒</span> Lägg till
+                    </div>
+                </div>
+                <div class="product-meta">
+                    <span class="product-brand">Topformula</span>
+                    <div class="product-pricing">
+                        <span class="current-price">42 kr</span>
+                        <span class="regular-price">Rek. pris: 84 kr</span>
+                    </div>
+                </div>
+                <h3 class="product-title">Topformula | Magnesium 300 mg | 100 tabletter</h3>
+                <div class="product-meta">
+                    <span class="product-size">100 TAB</span>
+                </div>
+                <div class="stars">★★★★★</div>
+            </a>
+
+            </article>
+
+            <!-- Produkt 3 -->
+            <article class="product-card">
+                <a href="product3.html" class="product-card">
+                <div class="product-image-container">
+                    <span class="discount-badge">- 25%</span>
+                    <img src="pro3.png" alt="Solbrun Plus">
+                    <span class="icon-heart">♡</span>
+                    <div class="icon-add-cart">
+                        <span>🛒</span> Lägg till
+                    </div>
+                </div>
+                <div class="product-meta">
+                    <span class="product-brand">Topformula</span>
+                    <div class="product-pricing">
+                        <span class="current-price">98,75 kr</span>
+                        <span class="regular-price">Rek. pris: 131,50 kr</span>
+                    </div>
+                </div>
+                <h3 class="product-title">Topformula | Solbrun Plus | Betakaroten 50 mg | 100 kapslar</h3>
+                <div class="product-meta">
+                    <span class="product-size">100 KAP</span>
+                </div>
+                <div class="stars">★★★★☆</div>
+                </a>
+            </article>
+
+            <!-- Produkt 4 -->
+            <article class="product-card">
+
+                <a href="product4.html" class="product-card">
+                <div class="product-image-container">
+                    <img src="pro4.png" alt="Magnesiumbisglycinat">
+                    <span class="icon-heart">♡</span>
+                    <div class="icon-add-cart">
+                        <span>🛒</span> Lägg till
+                    </div>
+                </div>
+                <div class="product-meta">
+                    <span class="product-brand">Topformula</span>
+                    <div class="product-pricing">
+                        <span class="current-price">74,75 kr</span>
+                        <span class="regular-price">Rek. pris: 99 kr</span>
+                    </div>
+                </div>
+                <h3 class="product-title">Topformula | Magnesiumbisglycinat + B6 | 100 kapslar</h3>
+                <div class="product-meta">
+                    <span class="product-size">100 KAP</span>
+                </div>
+                <div class="stars"></div>
+                </a>
+            </article>
+
+            <!-- Produkt 5 -->
+            <article class="product-card">
+                <a href="product5.html" class="product-card">
+                <div class="product-image-container">
+                    <span class="discount-badge">- 10%</span>
+                    <img src="pro5.png" alt="D-vitamin">
+                    <span class="icon-heart">♡</span>
+                    <div class="icon-add-cart">
+                        <span>🛒</span> Lägg till
+                    </div>
+                </div>
+                <div class="product-meta">
+                    <span class="product-brand">Topformula</span>
+                    <div class="product-pricing">
+                        <span class="current-price">24,50 kr</span>
+                        <span class="regular-price">Rek. pris: 49 kr</span>
+                    </div>
+                </div>
+                <h3 class="product-title">Topformula | D-vitamin | 2000 IE | 50 µg | 100 tabletter</h3>
+                <div class="product-meta">
+                    <span class="product-size">100 TAB</span>
+                </div>
+                <div class="stars">★★★★☆</div>
+                </a>
+            </article>
+
+            <!-- Produkt 6 -->
+            <article class="product-card">
+                <a href="product6.html" class="product-card">
+                <div class="product-image-container">
+                    <img src="pro6.png" alt="Skin Collagen">
+                    <span class="icon-heart">♡</span>
+                    <div class="icon-add-cart">
+                        <span>🛒</span> Lägg till
+                    </div>
+                </div>
+                <div class="product-meta">
+                    <span class="product-brand">Topformula</span>
+                    <div class="product-pricing">
+                        <span class="current-price">141 kr</span>
+                        <span class="regular-price">Rek. pris: 189 kr</span>
+                    </div>
+                </div>
+                <h3 class="product-title">Topformula | Skin Collagen | 100 kapslar</h3>
+                <div class="product-meta">
+                    <span class="product-size">100 KAP</span>
+                </div>
+                <div class="stars">★★★★★</div>
+                </a>
+            </article>
+
+            <!-- Produkt 7 -->
+            <article class="product-card">
+                <a href="product7.html" class="product-card">
+                <div class="product-image-container">
+                    <span class="discount-badge">- 15%</span>
+                    <img src="pro7.png" alt="Multivitamin Kvinna">
+                    <span class="icon-heart">♡</span>
+                    <div class="icon-add-cart">
+                        <span>🛒</span> Lägg till
+                    </div>
+                </div>
+                <div class="product-meta">
+                    <span class="product-brand">Topformula</span>
+                    <div class="product-pricing">
+                        <span class="current-price">55 kr</span>
+                        <span class="regular-price">Rek. pris: 85 kr</span>
+                    </div>
+                </div>
+                <h3 class="product-title">Topformula | Multivitamin och mineral Kvinna | 100 tabletter</h3>
+                <div class="product-meta">
+                    <span class="product-size">100 TAB</span>
+                </div>
+                <div class="stars">★★★★☆</div>
+                </a>
+            </article>
+
+            <!-- Produkt 8 -->
+            <article class="product-card">
+                <a href="product8.html" class="product-card">
+                <div class="product-image-container">
+                    <img src="pro8.png" alt="Multivitamin Man">
+                    <span class="icon-heart">♡</span>
+                    <div class="icon-add-cart">
+                        <span>🛒</span> Lägg till
+                    </div>
+                </div>
+                <div class="product-meta">
+                    <span class="product-brand">Topformula</span>
+                    <div class="product-pricing">
+                        <span class="current-price">55 kr</span>
+                        <span class="regular-price">Rek. pris: 85 kr</span>
+                    </div>
+                </div>
+                <h3 class="product-title">Topformula | Multivitamin och mineral Man | 100 tabletter</h3>
+                <div class="product-meta">
+                    <span class="product-size">100 TAB</span>
+                </div>
+                <div class="stars">★★★★★</div>
+                </a>
+            </article>
+
+        </section>
+
+        <!-- VANLIGA FRÅGOR (FAQ) -->
+        <section class="faq-section">
+            <h2>Hur vet jag vilka kosttillskott som passar just mina behov?</h2>
+            <p>Börja med att fundera på hur du mår, hur du äter och vad du vill stötta – till exempel energi, immunförsvar eller återhämtning. Topformulas sida Få hjälp guidar dig utifrån behov, livsstil eller målgrupp. Du kan också läsa produkttexterna för att hitta tillskott anpassade för träning, ålder, kosthållning eller specifika funktioner i kroppen.</p>
+
+            <h2>Hur kontrolleras kvaliteten på Topformulas kosttillskott?</h2>
+            <p>Alla produkter tillverkas i Topformulas egen svenska fabrik i Gamleby, med full kontroll i varje steg. Råvaror testas för renhet och identitet, och varje batch kvalitetskontrolleras innan leverans. Tillverkningen följer gällande EU-standard och HACCP-principer. Du får transparens i innehåll och produktion – för tillskott du kan känna dig trygg med.</p>
+
+            <h2>Kan kosttillskott ersätta läkarbehandling eller medicinering?</h2>
+            <p>Nej, kosttillskott är ett komplement till – inte en ersättning för – medicinsk behandling. De kan stötta kroppen vid brist, trötthet eller särskilda behov, men ersätter inte diagnos, receptbelagda läkemedel eller individuell vårdplan. Vid sjukdom, graviditet eller medicinering är det alltid bäst att rådgöra med läkare innan du börjar med nya tillskott.</p>
+
+            <h2>Hur ska kosttillskott förvaras för att behålla sin kvalitet?</h2>
+            <p>Förvara tillskott torrt, svalt och oåtkomligt för barn. Undvik direkt solljus, fukt och höga temperaturer – badrumsskåp är ofta för varma och fuktiga. Kapslar och tabletter ska helst hållas i originalförpackningen med locket ordentligt stängt. Förvaring på rätt sätt bevarar både hållbarhet och näringsinnehåll från första till sista dos.</p>
+
+            <h2>Vad är skillnaden mellan kapslar, tabletter och pulver – vilken form ska jag välja?</h2>
+            <p>Kapslar är lätta att svälja och skonsamma mot magen, tabletter är ofta mer koncentrerade, medan pulver ger flexibilitet i dosering. Välj form utifrån vad som känns bekvämt, och om du vill ta tillskottet med eller utan vätska. Pulver passar vid högre doser eller i smoothie, kapslar vid snabb och enkel dosering i vardagen.</p>
+        </section>
+
+        <!-- OM TOPFORMULA (TEXT FRÅN BILDEN) -->
+        <section class="company-info-container">
+            <!-- Vänster kolumn -->
+            <div class="info-col">
+                <h2>Topformula – Svensk kvalitet direkt från fabrik</h2>
+                <p>Topformula erbjuder svensktillverkade kosttillskott av högsta kvalitet, direkt från vår fabrik i Gamleby till din dörr. Sedan 2004 har vi levererat hälsokost online till över 350 000 unika kunder över hela Sverige.</p>
+
+                <h3>Kosttillskott och vitaminer online – utan mellanhänder</h3>
+                <p>Hos oss hittar du ett brett sortiment av vitaminer, mineraler och andra kosttillskott med upp till 50% lägre priser. Genom att sälja direkt från fabrik kan vi erbjuda hög kvalitet till konkurrenskraftiga priser, utan att kompromissa.</p>
+            </div>
+            
+            <!-- Höger kolumn -->
+            <div class="info-col">
+                <h3>Allt för din hälsa och träning</h3>
+                <p>Oavsett om du vill stärka immunförsvaret, förbättra din prestation eller återhämtning, erbjuder vi kosttillskott och andra typer av hälsoprodukter för att stötta dig i din aktiva livsstil. Vi hjälper dig gärna att hitta rätt produkter för dina behov!</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER (MÖRK) -->
+    <footer class="site-footer">
+        
+        <div class="footer-logo">
+            <span class="logo-icon">♡</span> topformula
+        </div>
+
+        <div class="footer-columns">
+            
+            <!-- Kolumn 1 -->
+            <div class="footer-col">
+                <h3>Kundtjänst</h3>
+                <p>Email: info@topformula.se</p>
+                <p>Telefon: 010 - 88 44 881</p>
+                <p>Mån - Fre, 09.15 - 14.00</p>
+                <p>(lunchstängt 12.00-12.30)</p>
+            </div>
+
+            <!-- Kolumn 2 -->
+            <div class="footer-col">
+                <h3>Information</h3>
+                <ul>
+                    <li><a href="#">Kundservice</a></li>
+                    <li><a href="#">Köpvillkor</a></li>
+                    <li><a href="#">Betalning & Leveranser</a></li>
+                    <li><a href="#">Integritetspolicy</a></li>
+                    <li><a href="#">Cookies</a></li>
+                    <li><a href="#">Om topformula</a></li>
+                    <li><a href="#">Tillgänglighetsredogörelse</a></li>
+                    <li><a href="#">Fakta & Guider</a></li>
+                    <li><a href="#">Vanliga produktfrågor</a></li>
+                </ul>
+            </div>
+
+            <!-- Kolumn 3 -->
+            <div class="footer-col">
+                <ul style="margin-top: 35px;">
+                    <li><a href="#">Svensktillverkat</a></li>
+                    <li><a href="#">Träning</a></li>
+                    <li><a href="#">Kosttillskott</a></li>
+                    <li><a href="#">Hudvård</a></li>
+                </ul>
+            </div>
+
+            <!-- Kolumn 4 (Lipscore) -->
+            <div class="footer-col">
+                <div class="lipscore-badge">
+                    <p style="font-size:24px; color:white; font-weight:bold;">4.7 <span style="font-size:12px; font-weight:normal;">/5</span></p>
+                    <p style="font-size:10px; color:white;">BASERAT PÅ 2344 BETYG</p>
+                    <p style="color:white; font-weight:bold; margin-top:5px;">☆ Lipscore</p>
+                </div>
+            </div>
+
+            <!-- Kolumn 5 -->
+            <div class="footer-col">
+                <h3>Nyhetsbrev</h3>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Din e-post" required>
+                    <button type="submit">Registrera</button>
+                </form>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="logos-row">
+                <span>Klarna.</span> <span>VISA</span> <span style="color:#f06421;">MC</span>
+            </div>
+            <div class="logos-row" style="color:white; font-size:14px;">
+                <span>🕊 EarlyBird</span> <span style="background:red; padding:2px 5px;">instabox</span> <span>DB SCHENKER</span> <span style="color:#00a5e5;">postnord</span> <span style="color:#d40511; background:#ffcc00; padding:2px 5px;">DHL</span>
+            </div>
+            <div class="copyright-text">
+                <p>Built by <strong>UMAIN</strong></p>
+                <p>Powered by <strong>geins</strong></p>
+                <p>Copyright &copy; Topformula</p>
+            </div>
+        </div>
+
+    </footer>
+    <!-- VARUKORG SIDOPANEL -->
+    <div id="cart-overlay" class="cart-overlay" onclick="closeCart()"></div>
+    <div id="cart-panel" class="cart-panel">
+        <div class="cart-header">
+            <h2 id="cart-title" style="font-size: 18px;">Varukorg (0)</h2>
+            <button class="cart-close" onclick="closeCart()">✕</button>
+        </div>
+        
+        <div id="cart-items-list" class="cart-items-list">
+            <!-- Produkterna ritas upp här av JavaScript -->
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-summary-row">
+                <span>Delsumma</span>
+                <span id="cart-subtotal">0 kr</span>
+            </div>
+            <div class="cart-summary-row">
+                <span>Estimerad fraktavgift</span>
+                <span style="font-weight: bold;">Fri frakt</span>
+            </div>
+            <div class="cart-summary-row" style="font-size: 18px; font-weight: bold; margin-top: 10px;">
+                <span>Totalt</span>
+                <span id="cart-total-price">0 kr</span>
+            </div>
+            <button class="btn-checkout">Gå till kassan</button>
+        </div>
+    </div>
+
+</body>
+</html>
